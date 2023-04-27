@@ -21,7 +21,7 @@ Our game is called the 'The Revival Shooter'. It is a 2D-platformer game, in whi
 - If the enemy collides with the player, the super power and health bar reduces. 
 - There are fixed object such as blocks where the player can jump on.
 - If the shooter kills one enemy, then the score increases by 1.
-- if the shooter kills one enemy, then cash increases to 5 per enemy. 
+- one enemy equals to 5 cash,  if the shooter kills one enemy, then cash drops down and the player collects it.
 - If the player loses all health bar and superpowers, the player loses the game and the game ends.
  
 
